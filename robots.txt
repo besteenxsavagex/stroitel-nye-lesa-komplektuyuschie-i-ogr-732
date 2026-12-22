@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sever-lesa.ru/sitemap.xml
